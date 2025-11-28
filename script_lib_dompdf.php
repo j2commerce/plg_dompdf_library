@@ -1,18 +1,26 @@
 <?php
 /**
- * @package J2Store
- * @copyright Copyright (c)2014-17 Ramesh Elamathi / J2Store.org
- * @license GNU GPL v3 or later
+ * @package     Joomla.Library
+ * @subpackage  J2Commerce.lib_dompdf
+ *
+ * @copyright Copyright (C) 2014-2024 Weblogicx India. All rights reserved.
+ * @copyright Copyright (C) 2025 J2Commerce, LLC. All rights reserved.
+ * @license https://www.gnu.org/licenses/gpl-3.0.html GNU/GPLv3 or later
+ * @website https://www.j2commerce.com
  */
-/** ensure this file is being included by a parent file */
-defined('_JEXEC') or die('Restricted access');
-jimport('joomla.filesystem.file');
-include_once(JPATH_ADMINISTRATOR.'/components/com_j2store/version.php');
-class plgLib_dompdfInstallerScript{
-	function preflight( $type, $parent ) {
-		if (version_compare(phpversion(), '7.1', '<')) {
-            \Joomla\CMS\Factory::getApplication()->enqueueMessage( null, 'You need PHP Version 5.4 to install this package' );
-			return false;
-		}
-	}
+
+defined('_JEXEC') or die;
+
+use Joomla\CMS\Component\ComponentHelper;
+use Joomla\CMS\Factory;
+use Joomla\CMS\Installer\InstallerAdapter;
+use Joomla\CMS\Installer\InstallerScript;
+use Joomla\Filesystem\Path;
+
+class lib_dompdfInstallerScript extends InstallerScript
+{
+    public function __construct($installer)
+    {
+        $this->minimumJoomla = '4.0.0';
+    }
 }
