@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInita93271dd13b797bc42be7fa85eb30ecb
+class ComposerStaticInit4a9d4cf747e4313ccce026c5290258f3
 {
     public static $prefixLengthsPsr4 = array (
         'S' => 
@@ -29,7 +29,7 @@ class ComposerStaticInita93271dd13b797bc42be7fa85eb30ecb
     public static $prefixDirsPsr4 = array (
         'Svg\\' => 
         array (
-            0 => __DIR__ . '/..' . '/phenx/php-svg-lib/src/Svg',
+            0 => __DIR__ . '/..' . '/dompdf/php-svg-lib/src/Svg',
         ),
         'Sabberworm\\CSS\\' => 
         array (
@@ -41,7 +41,7 @@ class ComposerStaticInita93271dd13b797bc42be7fa85eb30ecb
         ),
         'FontLib\\' => 
         array (
-            0 => __DIR__ . '/..' . '/phenx/php-font-lib/src/FontLib',
+            0 => __DIR__ . '/..' . '/dompdf/php-font-lib/src/FontLib',
         ),
         'Dompdf\\' => 
         array (
@@ -57,9 +57,9 @@ class ComposerStaticInita93271dd13b797bc42be7fa85eb30ecb
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInita93271dd13b797bc42be7fa85eb30ecb::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInita93271dd13b797bc42be7fa85eb30ecb::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInita93271dd13b797bc42be7fa85eb30ecb::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit4a9d4cf747e4313ccce026c5290258f3::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit4a9d4cf747e4313ccce026c5290258f3::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit4a9d4cf747e4313ccce026c5290258f3::$classMap;
 
         }, null, ClassLoader::class);
     }
