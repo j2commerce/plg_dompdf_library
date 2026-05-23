@@ -1,21 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="library" method="upgrade">
 	<name>dompdf</name>
-	<version>3.1.4</version>
-	<creationDate>NOV 2025</creationDate>
+	<version>3.1.5</version>
+	<creationDate>MAY 2026</creationDate>
 	<libraryname>dompdf</libraryname>
-    <author>J2Commerce</author>
-    <authorEmail>support@j2commerce.com</authorEmail>
-    <authorUrl>https://www.j2commerce.com</authorUrl>
-    <copyright>2023 J2Store</copyright>
-    <copyright>2024-2025 J2Commerce, LLC</copyright>
-    <license>GNU General Public License v3 or later versions</license>
+	<author>J2Commerce</author>
+	<authorEmail>support@j2commerce.com</authorEmail>
+	<authorUrl>https://www.j2commerce.com</authorUrl>
+	<copyright>2023 J2Store</copyright>
+	<copyright>2024-2025 J2Commerce, LLC</copyright>
+	<license>GNU General Public License v3 or later versions</license>
 	<description>Dompdf library (HTML to PDF converter)</description>
 	<scriptfile>script_lib_dompdf.php</scriptfile>
-    <files>
+	<files>
 		<folder>vendor</folder>
 		<filename>web.config</filename>
 		<filename>version.php</filename>
 		<filename>autoload.inc.php</filename>
-    </files>
+	</files>
+	<updateservers>
+		<server type="extension" priority="1" name="DOM PDF Library auto updater">https://updates.j2commerce.com/dompdf.xml</server>
+	</updateservers>
 </extension>
