@@ -11,4 +11,4 @@
 
 defined('_JEXEC') or die;
 
-define('DOMPDF_VERSION', '3.1.5');
+define('DOMPDF_VERSION', '3.1.6');
