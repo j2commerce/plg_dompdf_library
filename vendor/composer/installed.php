@@ -20,12 +20,12 @@
             'dev_requirement' => false,
         ),
         'dompdf/dompdf' => array(
-            'pretty_version' => 'v3.1.5',
-            'version' => '3.1.5.0',
+            'pretty_version' => 'v3.1.6',
+            'version' => '3.1.6.0',
             'type' => 'library',
             'install_path' => __DIR__ . '/../dompdf/dompdf',
             'aliases' => array(),
-            'reference' => 'f11ead23a8a76d0ff9bbc6c7c8fd7e05ca328496',
+            'reference' => '6d4b4eb8500f7a786da8868ba463a71b725a4005',
             'dev_requirement' => false,
         ),
         'dompdf/php-font-lib' => array(
@@ -47,12 +47,12 @@
             'dev_requirement' => false,
         ),
         'masterminds/html5' => array(
-            'pretty_version' => '2.10.0',
-            'version' => '2.10.0.0',
+            'pretty_version' => '2.10.1',
+            'version' => '2.10.1.0',
             'type' => 'library',
             'install_path' => __DIR__ . '/../masterminds/html5',
             'aliases' => array(),
-            'reference' => 'fcf91eb64359852f00d921887b219479b4f21251',
+            'reference' => 'fd5018f6815fff903946d0564977b44ce8010e29',
             'dev_requirement' => false,
         ),
         'sabberworm/php-css-parser' => array(
