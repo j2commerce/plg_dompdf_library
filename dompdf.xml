@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="library" method="upgrade">
 	<name>dompdf</name>
-	<version>3.1.5</version>
+	<version>3.1.6</version>
 	<creationDate>MAY 2026</creationDate>
 	<libraryname>dompdf</libraryname>
 	<author>J2Commerce</author>
